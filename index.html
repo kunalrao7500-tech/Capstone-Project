@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="NovaKart — a modern e-commerce store featuring electronics, fashion and lifestyle products." />
+  <title>NovaKart — Shop Smarter, Live Better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <p class="announce">🎉 Free shipping on orders over $50 &nbsp;·&nbsp; 30-day easy returns</p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="NovaKart home">
+        <span class="logo-mark">N</span> Nova<em>Kart</em>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#deals">Deals</a></li>
+          <li><a href="#newsletter">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" role="search" action="#products" method="get">
+          <label for="site-search" class="visually-hidden">Search products</label>
+          <input type="search" id="site-search" name="q" placeholder="Search products…" />
+          <button type="submit" aria-label="Search">🔍</button>
+        </form>
+
+        <a href="#cart-preview" class="cart-btn" aria-label="Cart, 3 items">
+          🛒 <span class="cart-badge">3</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">New Season · Tech &amp; Style</p>
+        <h1 id="hero-title">Gear that keeps up with <span class="accent">your life</span></h1>
+        <p class="lead">
+          Hand-picked electronics, fashion and lifestyle essentials — up to
+          <strong>40% off</strong> during the winter drop.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">Shop the drop</a>
+          <a class="btn btn-ghost" href="product.html">View featured product</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12k+</strong><span>Products</span></li>
+          <li><strong>48h</strong><span>Delivery</span></li>
+          <li><strong>4.8★</strong><span>Avg. rating</span></li>
+        </ul>
+      </div>
+
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80"
+          alt="Premium wireless headphones on a colourful gradient backdrop" loading="eager" />
+        <figcaption>Featured · NovaSound Pro Headphones</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="trust" aria-label="Why shop with us">
+    <div class="container trust-grid">
+      <article><span>🚚</span>
+        <h2>Fast Delivery</h2>
+        <p>Free 2-day shipping on all orders over $50.</p>
+      </article>
+      <article><span>↩️</span>
+        <h2>Easy Returns</h2>
+        <p>Changed your mind? Return within 30 days.</p>
+      </article>
+      <article><span>🔒</span>
+        <h2>Secure Payments</h2>
+        <p>256-bit encrypted checkout, all major cards.</p>
+      </article>
+      <article><span>💬</span>
+        <h2>24/7 Support</h2>
+        <p>Real humans, ready to help any time.</p>
+      </article>
+    </div>
+  </section>
+
+  <main id="products" class="catalogue container">
+
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#products">Electronics</a></li>
+        <li aria-current="page">All Products</li>
+      </ol>
+    </nav>
+
+    <div class="catalogue-grid">
+
+    
+      <aside class="filters" aria-labelledby="filters-title">
+        <h2 id="filters-title">Filters</h2>
+
+        <form action="#products" method="get">
+          <fieldset>
+            <legend>Category</legend>
+            <ul class="check-list">
+              <li><label><input type="checkbox" name="cat" checked /> Audio</label></li>
+              <li><label><input type="checkbox" name="cat" /> Wearables</label></li>
+              <li><label><input type="checkbox" name="cat" /> Laptops</label></li>
+              <li><label><input type="checkbox" name="cat" /> Cameras</label></li>
+              <li><label><input type="checkbox" name="cat" /> Accessories</label></li>
+            </ul>
+          </fieldset>
+
+          <fieldset>
+            <legend>Price Range</legend>
+            <label for="max-price" class="range-label">Up to $<output id="price-out"
+                for="max-price">300</output></label>
+            <input type="range" id="max-price" name="price" min="10" max="500" value="300" step="10" />
+            <ul class="price-quick">
+              <li><button type="button">Under $50</button></li>
+              <li><button type="button">$50 – $150</button></li>
+              <li><button type="button">$150+</button></li>
+            </ul>
+          </fieldset>
+
+          <fieldset>
+            <legend>Rating</legend>
+            <ul class="check-list">
+              <li><label><input type="radio" name="rating" /> ★★★★★ &amp; up</label></li>
+              <li><label><input type="radio" name="rating" checked /> ★★★★ &amp; up</label></li>
+              <li><label><input type="radio" name="rating" /> Any rating</label></li>
+            </ul>
+          </fieldset>
+
+          <fieldset>
+            <legend>Color</legend>
+            <ul class="swatches">
+              <li><label aria-label="Black"><input type="checkbox" name="color" /><span
+                    style="--sw:#1f2430"></span></label></li>
+              <li><label aria-label="Blue"><input type="checkbox" name="color" /><span
+                    style="--sw:#3b82f6"></span></label></li>
+              <li><label aria-label="Green"><input type="checkbox" name="color" /><span
+                    style="--sw:#10b981"></span></label></li>
+              <li><label aria-label="Rose"><input type="checkbox" name="color" /><span
+                    style="--sw:#f43f5e"></span></label></li>
+              <li><label aria-label="Amber"><input type="checkbox" name="color" /><span
+                    style="--sw:#f59e0b"></span></label></li>
+            </ul>
+          </fieldset>
+
+          <button class="btn btn-primary btn-block" type="submit">Apply Filters</button>
+          <button class="btn btn-ghost btn-block" type="reset">Reset</button>
+        </form>
+      </aside>
+
+      <section class="products" aria-labelledby="products-title">
+        <div class="toolbar">
+          <h1 id="products-title">Electronics <small>(24 products)</small></h1>
+          <div class="toolbar-sort">
+            <label for="sort">Sort by</label>
+            <select id="sort" name="sort">
+              <option>Popularity</option>
+              <option>Price: Low → High</option>
+              <option>Price: High → Low</option>
+              <option>Top rated</option>
+            </select>
+          </div>
+        </div>
+
+        <ul class="product-grid">
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80"
+                alt="NovaSound Pro wireless headphones in matte black" loading="lazy" />
+              <span class="badge badge-sale">-25%</span>
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Audio</p>
+              <h2><a href="product.html">NovaSound Pro Headphones</a></h2>
+              <p class="stars" aria-label="Rated 4.8 out of 5">★★★★★ <span>4.8 (312)</span></p>
+              <p class="price"><s>$199</s> <strong>$149</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80"
+                alt="Chrono Fit smartwatch with black sport band" loading="lazy" />
+              <span class="badge">New</span>
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Wearables</p>
+              <h2><a href="product.html">Chrono Fit Smartwatch</a></h2>
+              <p class="stars" aria-label="Rated 4.6 out of 5">★★★★☆ <span>4.6 (208)</span></p>
+              <p class="price"><strong>$129</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a859?w=600&q=80"
+                alt="Slim aluminium laptop open on a desk" loading="lazy" />
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Laptops</p>
+              <h2><a href="product.html">AeroBook 14 Ultra</a></h2>
+              <p class="stars" aria-label="Rated 4.9 out of 5">★★★★★ <span>4.9 (877)</span></p>
+              <p class="price"><strong>$899</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&q=80"
+                alt="Compact mirrorless camera with prime lens" loading="lazy" />
+              <span class="badge badge-sale">-15%</span>
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Cameras</p>
+              <h2><a href="product.html">PixelCraft M50 Kit</a></h2>
+              <p class="stars" aria-label="Rated 4.7 out of 5">★★★★☆ <span>4.7 (154)</span></p>
+              <p class="price"><s>$799</s> <strong>$679</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600&q=80"
+                alt="White running sneakers on a plain backdrop" loading="lazy" />
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Lifestyle</p>
+              <h2><a href="product.html">Drift Runner Sneakers</a></h2>
+              <p class="stars" aria-label="Rated 4.5 out of 5">★★★★☆ <span>4.5 (96)</span></p>
+              <p class="price"><strong>$89</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1583394835339-5cc25295de86?w=600&q=80"
+                alt="Over-ear gaming headset with microphone" loading="lazy" />
+              <span class="badge">Hot</span>
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Audio</p>
+              <h2><a href="product.html">EchoWave Gaming Headset</a></h2>
+              <p class="stars" aria-label="Rated 4.4 out of 5">★★★★☆ <span>4.4 (443)</span></p>
+              <p class="price"><strong>$74</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80"
+                alt="Trendy sunglasses with dark lenses" loading="lazy" />
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Accessories</p>
+              <h2><a href="product.html">Solstice Sunglasses</a></h2>
+              <p class="stars" aria-label="Rated 4.3 out of 5">★★★★☆ <span>4.3 (61)</span></p>
+              <p class="price"><strong>$59</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+          <li class="card">
+            <figure class="card-media">
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80"
+                alt="Red high-top sneaker on display" loading="lazy" />
+              <span class="badge badge-sale">-30%</span>
+              <button class="wish" aria-label="Add to wishlist">♡</button>
+            </figure>
+            <div class="card-body">
+              <p class="card-cat">Lifestyle</p>
+              <h2><a href="product.html">Flare High-Tops</a></h2>
+              <p class="stars" aria-label="Rated 4.6 out of 5">★★★★☆ <span>4.6 (132)</span></p>
+              <p class="price"><s>$120</s> <strong>$84</strong></p>
+              <button class="btn add-cart" type="button">Add to Cart</button>
+            </div>
+          </li>
+
+        </ul>
+
+        <nav class="pagination" aria-label="Pagination">
+          <a href="#products" class="page-btn" aria-label="Previous page">‹ Prev</a>
+          <a href="#products" class="page-btn active" aria-current="page">1</a>
+          <a href="#products" class="page-btn">2</a>
+          <a href="#products" class="page-btn">3</a>
+          <a href="#products" class="page-btn" aria-label="Next page">Next ›</a>
+        </nav>
+      </section>
+    </div>
+  </main>
+
+  <section id="deals" class="deals" aria-labelledby="deals-title">
+    <div class="container deals-inner">
+      <h2 id="deals-title">⚡ Flash Deal — ends in 12:42:07</h2>
+      <p>Up to 40% off audio gear. No code needed.</p>
+      <a class="btn btn-light" href="#products">Grab the deal</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <section class="footer-brand">
+        <p class="logo"><span class="logo-mark">N</span> Nova<em>Kart</em></p>
+        <p>Thoughtfully curated tech &amp; lifestyle goods, delivered fast and backed by real support.</p>
+        <ul class="socials">
+          <li><a href="#" aria-label="Instagram">◎</a></li>
+          <li><a href="#" aria-label="X (Twitter)">𝕏</a></li>
+          <li><a href="#" aria-label="YouTube">▶</a></li>
+        </ul>
+      </section>
+
+      <nav aria-label="Shop links">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#products">All Products</a></li>
+          <li><a href="#products">Audio</a></li>
+          <li><a href="#products">Wearables</a></li>
+          <li><a href="#products">Gift Cards</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Support links">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="#">Shipping &amp; Returns</a></li>
+          <li><a href="#">Order Tracking</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <section id="newsletter" aria-labelledby="nl-title">
+        <h3 id="nl-title">Join the newsletter</h3>
+        <form action="#" method="post">
+          <label for="nl-email" class="visually-hidden">Email address</label>
+          <input type="email" id="nl-email" name="email" placeholder="you@example.com" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <small>No spam — unsubscribe anytime.</small>
+      </section>
+    </div>
+
+    <p class="copyright container">© 2026 NovaKart. Built with pure HTML5 &amp; CSS3.</p>
+  </footer>
+
+</body>
+
+</html>
